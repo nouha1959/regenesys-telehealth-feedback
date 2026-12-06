@@ -377,3 +377,54 @@ Earlier baseline (Nov 17, 2026, ~11:12 AM EST, morning run): Instagram 33 posts 
 
 ## Sync log
 - 2026-12-04 (12:30 PM) — ORIG-2026-12-04: "What helps you stay strong and steady?" image posted to Threads (2-part) and Discord #general (links above); Instagram MISSED at the owner-only phone-verification gate; editorial rotation #2 (unified clinician care software, text framing only). TikTok/YouTube skipped — no video exists for this run. Pinned ask: Instagram missed with the platform; Threads part 2 carries the question + invite. Engagement sweep: no unanswered genuine audience question or comment on checked platforms; Instagram not checkable. Outbound engagement: 1 action (University of Michigan Medicine on Threads). Discord community participation: no new server joined; one genuine comment in Endel Bubble #questions-answers; external count 1 of 3. Consented totals remain as last verified Nov 5, 2026, ~7:15 PM EST — NOT freshly verified today (STALE).
+
+## 2026-12-05 — Regenesys daily (10:52 AM)
+- Storyline: Audience co-creation (video, 18.0s vertical 1080x1920, narrated; diverse friends sharing ideas at a sunny outdoor table, then a park walk)
+- Threads: https://www.threads.com/@tryregenesys/post/Dgkp24nlUWW (3-part)
+- TikTok: https://www.tiktok.com/@tryregenesys/video/7715850540755766542
+- Discord: #general in the official Regenesys server https://discord.com/channels/1566443441913724988/1566443443285393440 (Dec 5, 11:04 AM EST; direct questionnaire link in message)
+- Instagram: missed — phone-verification gate ("Enter your mobile number" / "Confirm you're human", accounts/suspended redirect), same as Dec 1-4; owner-only step
+- YouTube: missed — saved Google password rejected (standing since Nov 6); backlog now 15 videos
+- Counts (Dec 5): Threads 4 followers, Insights (30 days) 2,867 views / 2,202 viewers / 63 interactions; TikTok 19 videos, 2 followers, 1 following, 0 likes; Discord 1 member; Instagram not observable (gated)
+- Engagement: no audience replies needed on checked platforms; Instagram/YouTube not checkable. Outbound: 3 Threads replies (Mayo Clinic, Peter Diamandis, Cleveland Clinic). Pinned ask: TikTok comment posted, unpinned (no Pin option on web); Threads final part carries the invite. Discord community: Endel Bubble member (1 of 3), no suitable conversation today.
+- Form counts NOT re-verified — last verified Nov 5, 2026 (STALE): 1 waitlist / 1 questionnaire, both Oct 31 internal tests, public sign-ups 0.
+
+## 2026-12-05 — Original campaign (12:30 PM)
+- Dec 5, 2026 (12:30 PM) — ORIG-2026-12-05, second daily "Original community feedback campaign": "What does a morning that works for you look like?" (image; editorial rotation #3 — healthcare B2B software, tools in development for practices and healthcare organizations, text framing only): Threads (2-part) https://www.threads.com/@tryregenesys/post/Dgk0SV7kdob · Discord #general https://discord.com/channels/1566443441913724988/1566443443285393440 (posted 12:28 / 12:30 PM EST; brand account verified before each post; Discord message carries the direct questionnaire link). Instagram MISSED — @tryregenesys gated behind the owner-only phone-verification step (mobile number + SMS/WhatsApp code), same gate as Dec 1–4 and this morning's run; no bypass attempted. TikTok/YouTube skipped — no video exists for this run. Pinned ask: Instagram missed with the platform; Threads part 2 carries the question + questionnaire invite. Engagement sweep Dec 5: no unanswered genuine audience question or comment on checked platforms (Threads, Discord); Instagram not checkable (gate). Outbound engagement: 1 of 3 — Threads reply to Peter Diamandis on a fresh post (3 minutes old; not a post engaged this morning); every other fresh followed-account post was already engaged today. Discord community participation: no new server joined; one genuine comment in Endel Bubble #show-your-work; external count stays 1 of 3. Audience counts Dec 5 midday: Threads 4 followers, Insights (30 days) 2,867 views / 2,202 viewers / 63 interactions / +1 net followers; Discord sole member. Form counts NOT re-verified today — last verified Nov 5, 2026, ~7:15 PM EST (STALE): 1 waitlist / 1 questionnaire, both the Oct 31 internal tests, public sign-ups 0.
+
+## Audience (observed Dec 5, 2026, ~12:37 PM EST, read off the platform screens — midday run)
+
+- Threads: 4 followers; Insights (30 days) 2,867 views / 2,202 viewers / 63 interactions / +1 net followers. Today's thread: 6 views, no audience replies at check (the thread's part 2 is the brand's own).
+- Discord: the brand's own server's only member is the brand itself. External-server count 1 of 3 (Endel Bubble; one participation comment left there this midday run).
+- Instagram: not observable — @tryregenesys gated behind the owner-only phone-verification step.
+- No audience question or comment was found on any checked brand account in the Dec 5 midday engagement sweep.
+- Outbound engagement Dec 5 midday: 1 action — Threads reply to Peter Diamandis (fresh post).
+
+## Sync log
+- 2026-12-05 (12:30 PM) — ORIG-2026-12-05: "What does a morning that works for you look like?" image posted to Threads (2-part) and Discord #general (links above); Instagram MISSED at the owner-only phone-verification gate; editorial rotation #3 (healthcare B2B software, text framing only). TikTok/YouTube skipped — no video exists for this run. Pinned ask: Instagram missed with the platform; Threads part 2 carries the question + invite. Engagement sweep: no unanswered genuine audience question or comment on checked platforms; Instagram not checkable. Outbound engagement: 1 action (Peter Diamandis on Threads, fresh post). Discord community participation: no new server joined; one genuine comment in Endel Bubble #show-your-work; external count 1 of 3. Consented totals remain as last verified Nov 5, 2026, ~7:15 PM EST — NOT freshly verified today (STALE).
+
+## 2026-12-06 — Regenesys daily (10:52 AM)
+- Storyline: Morning habits (image; cheerful East Asian man in his early 70s, sunrise porch stretch, glass of water, walking shoes; teal band "Regenesys — Personalized Longevity & Wellness")
+- Threads: https://www.threads.com/@tryregenesys/post/DgnOc_ukXiK (3-part)
+- Discord #general: https://discord.com/channels/1566443441913724988/1566443443285393440 (image + direct questionnaire link)
+- Instagram: MISSED — still gated at the owner-only phone-verification step ("Enter your mobile number", accounts/suspended), Dec 1–6; not forced.
+- TikTok/YouTube: skipped — image day, no video.
+- Pinned ask: Instagram missed with the platform; Threads part 2 and Discord carry the question + questionnaire invite.
+- Engagement: no unanswered genuine audience question or comment on checked platforms; Instagram/YouTube not checkable (gate / signed out).
+- Outbound engagement: 3 Threads replies — Peter Diamandis (AI economics), Mayo Clinic (women in medical research), Cleveland Clinic (flexibility).
+- Discord community: no new server joined; 1 genuine comment in Endel Bubble #show-your-work; external count stays 1 of 3.
+- Audience Dec 6: Threads 4 followers, Insights (30 days) 2,959 views / 2,286 viewers / 63 interactions / +1 net followers; Discord sole member. Form counts NOT re-verified — last verified Nov 5, 2026 (STALE): 1 waitlist / 1 questionnaire, both Oct 31 internal tests, public sign-ups 0.
+
+## 2026-12-06 — Original campaign (12:30 PM)
+- Dec 6, 2026 (12:30 PM) — ORIG-2026-12-06, second daily "Original community feedback campaign": "What would support between visits look like?" (image; editorial rotation #4 — LifeX, a social community and shopping arm, in development, text framing only): Threads (2-part) https://www.threads.com/@tryregenesys/post/DgnZFZ2kekm · Discord #general https://discord.com/channels/1566443441913724988/1566443443285393440 (posted 12:28 / 12:30 PM EST; brand account verified before each post; Discord message carries the direct questionnaire link). Instagram MISSED — @tryregenesys gated behind the owner-only phone-verification step (mobile number + SMS/WhatsApp code), same gate as Dec 1–5 and this morning's run; no bypass attempted. TikTok/YouTube skipped — no video exists for this run. Pinned ask: Instagram missed with the platform; Threads part 2 carries the question + questionnaire invite. Engagement sweep Dec 6: no unanswered genuine audience question or comment on checked platforms (Threads, Discord); Instagram not checkable (gate). Outbound engagement: 0 of 3 — within 6h the only followed accounts posting were Peter Diamandis, Mayo Clinic, and Cleveland Clinic, all already engaged this morning; no suitable fresh post existed. Discord community participation: no new server joined; one genuine welcome comment in Endel Bubble #questions-answers; external count stays 1 of 3. Audience counts Dec 6 midday: Threads 4 followers, Insights (30 days) 2,959 views / 2,286 viewers / 63 interactions / +1 net followers; Discord sole member. Form counts NOT re-verified today — last verified Nov 5, 2026, ~7:15 PM EST (STALE): 1 waitlist / 1 questionnaire, both the Oct 31 internal tests, public sign-ups 0.
+
+## Audience (observed Dec 6, 2026, ~12:37 PM EST, read off the platform screens — midday run)
+
+- Threads: 4 followers; Insights (30 days) 2,959 views / 2,286 viewers / 63 interactions / +1 net followers. Today's thread: 1 view at check, no audience replies (the thread's part 2 is the brand's own).
+- Discord: the brand's own server's only member is the brand itself. External-server count 1 of 3 (Endel Bubble; one participation comment left there this midday run).
+- Instagram: not observable — @tryregenesys gated behind the owner-only phone-verification step.
+- No audience question or comment was found on any checked brand account in the Dec 6 midday engagement sweep.
+- Outbound engagement Dec 6 midday: 0 actions — no suitable fresh followed-account post outside accounts already engaged this morning.
+
+## Sync log
+- 2026-12-06 (12:30 PM) — ORIG-2026-12-06: "What would support between visits look like?" image posted to Threads (2-part) and Discord #general (links above); Instagram MISSED at the owner-only phone-verification gate; editorial rotation #4 (LifeX, text framing only). TikTok/YouTube skipped — no video exists for this run. Pinned ask: Instagram missed with the platform; Threads part 2 carries the question + invite. Engagement sweep: no unanswered genuine audience question or comment on checked platforms; Instagram not checkable. Outbound engagement: 0 actions — no suitable fresh followed-account post. Discord community participation: no new server joined; one genuine comment in Endel Bubble #questions-answers; external count 1 of 3. Consented totals remain as last verified Nov 5, 2026, ~7:15 PM EST — NOT freshly verified today (STALE).
